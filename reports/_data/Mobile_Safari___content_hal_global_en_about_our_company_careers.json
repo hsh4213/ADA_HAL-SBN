@@ -1,0 +1,167 @@
+{
+  "project": "Mobile Safari",
+  "projectLabel": "Mobile_Safari",
+  "linkType": "internal",
+  "status": "failed",
+  "page": "/content/hal/global/en/about/our-company/careers",
+  "url": "https://aem-qa.hollandamerica.com/content/hal/global/en/about/our-company/careers",
+  "timestamp": "2026-12-01T18:18:12.134Z",
+  "counts": {
+    "total": 1,
+    "critical": 0,
+    "serious": 1,
+    "moderate": 0,
+    "minor": 0
+  },
+  "violations": [
+    {
+      "id": "scrollable-region-focusable",
+      "impact": "serious",
+      "help": "Scrollable region must have keyboard access",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/scrollable-region-focusable?application=playwright",
+      "nodeCount": 1,
+      "targets": [
+        ".benefit-details:nth-child(2) > .cruise-ports-gallery[aria-label=\"media gallery\"] > .__cruise-ports-gallery-pictures"
+      ]
+    }
+  ],
+  "incomplete": 2,
+  "incompleteList": [
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=playwright",
+      "nodeCount": 18,
+      "nodes": [
+        {
+          "target": "h1",
+          "html": "<h1 class=\"heading\">Careers</h1>",
+          "reason": [
+            "Element's background color could not be determined because it is overlapped by another element"
+          ]
+        },
+        {
+          "target": ".subheading > p",
+          "html": "<p>Begin your journey with Holland America Line, where experiences are too good to hurry through.</p>",
+          "reason": [
+            "Element's background color could not be determined because it is overlapped by another element"
+          ]
+        },
+        {
+          "target": ".text-cta",
+          "html": "<span class=\"text-cta\">Apply Now</span>",
+          "reason": [
+            "Element's background color could not be determined because it is overlapped by another element"
+          ]
+        },
+        {
+          "target": ".cmp-home-footer__title__heading",
+          "html": "<h2 class=\"cmp-home-footer__title__heading\">Savour the Journey</h2>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": ".cmp-home-footer__sub-heading-text",
+          "html": "<span class=\"cmp-home-footer__sub-heading-text\">Experiences With Us Are Too Good To Hurry Through</span>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "#discover-button > .cmp-home-footer__list-title",
+          "html": "<span class=\"cmp-home-footer__list-title\">Explore Cruises</span>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "#resources-button > .cmp-home-footer__list-title",
+          "html": "<span class=\"cmp-home-footer__list-title\">Cruise Destinations</span>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "#about-us-button > .cmp-home-footer__list-title",
+          "html": "<span class=\"cmp-home-footer__list-title\">Plan &amp; Manage Your Cruise</span>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "#help-button > .cmp-home-footer__list-title",
+          "html": "<span class=\"cmp-home-footer__list-title\">Customer Support</span>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": ".cmp-home-footer__banner-title",
+          "html": "<div class=\"cmp-home-footer__banner-title\">\n                            Navigator Mobile App\n                        </div>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": ".cmp-home-footer__banner-decription > div",
+          "html": "<div style=\"\ttext-align: center;\n\">Plan activities, purchase shore excursions, make reservations and more right from your phone while on board.</div>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "a[data-automation-id=\"careers-utility-link-0\"]",
+          "html": "<a data-automation-id=\"careers-utility-link-0\" href=\"/content/hal/global/en/site-map\" target=\"_self\" aria-label=\"Site Map\">Site Map</a>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "a[data-automation-id=\"careers-utility-link-1\"]",
+          "html": "<a data-automation-id=\"careers-utility-link-1\" href=\"/content/hal/global/en/about/our-company/careers\" target=\"_self\" aria-label=\"Careers\">Careers</a>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "a[data-automation-id=\"careers-utility-link-2\"]",
+          "html": "<a data-automation-id=\"careers-utility-link-2\" href=\"/content/hal/global/en/legal-privacy/passenger-bill-of-rights\" target=\"_self\" aria-label=\"Passenger Bill of Rights\">Passenger Bill of Rights</a>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "a[data-automation-id=\"careers-utility-link-3\"]",
+          "html": "<a data-automation-id=\"careers-utility-link-3\" href=\"/content/hal/global/en/legal-privacy/cruise-contract\" target=\"_self\" aria-label=\"Cruise Contract\">Cruise Contract</a>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "video-caption",
+      "impact": "critical",
+      "help": "<video> elements must have captions",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/video-caption?application=playwright",
+      "nodeCount": 1,
+      "nodes": [
+        {
+          "target": "video",
+          "html": "<video playsinline=\"\" class=\"video-player video-style\" preload=\"metadata\" poster=\"/content/dam/hal/marketing-assets/career-hub/c124-career-hero.png\" title=\"Careers\" muted=\"true\" loop=\"true\" autoplay=\"true\">",
+          "reason": [
+            "Check that captions are available for the element"
+          ]
+        }
+      ]
+    }
+  ],
+  "artifacts": {
+    "html": "Mobile_Safari/html/content_hal_global_en_about_our_company_careers-Careers-Mobile_Safari-2026-12-01T18-18-05-129Z.html",
+    "json": "Mobile_Safari/json/content_hal_global_en_about_our_company_careers-Careers-Mobile_Safari-2026-12-01T18-18-05-129Z.json",
+    "fullPage": "Mobile_Safari/screenshots/content_hal_global_en_about_our_company_careers-Careers-Mobile_Safari-2026-12-01T18-18-05-129Z.png",
+    "annotated": "Mobile_Safari/screenshots/content_hal_global_en_about_our_company_careers-Careers-Mobile_Safari-2026-12-01T18-18-05-129Z-annotated.png"
+  }
+}

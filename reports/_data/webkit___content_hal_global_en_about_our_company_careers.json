@@ -1,0 +1,170 @@
+{
+  "project": "webkit",
+  "projectLabel": "webkit",
+  "linkType": "internal",
+  "status": "failed",
+  "page": "/content/hal/global/en/about/our-company/careers",
+  "url": "https://aem-qa.hollandamerica.com/content/hal/global/en/about/our-company/careers",
+  "timestamp": "2026-12-01T18:15:12.248Z",
+  "counts": {
+    "total": 1,
+    "critical": 0,
+    "serious": 1,
+    "moderate": 0,
+    "minor": 0
+  },
+  "violations": [
+    {
+      "id": "aria-hidden-focus",
+      "impact": "serious",
+      "help": "ARIA hidden element must not be focusable or contain focusable elements",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-hidden-focus?application=playwright",
+      "nodeCount": 4,
+      "targets": [
+        "#discover-links",
+        "#resources-links",
+        "#about-us-links",
+        "#help-links"
+      ]
+    }
+  ],
+  "incomplete": 2,
+  "incompleteList": [
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=playwright",
+      "nodeCount": 64,
+      "nodes": [
+        {
+          "target": ".cmp-global-header__navigation-items-top-row:nth-child(1) > .search-icon.cmp-global-header__menu-link[data-automation-id=\"careers-Search\"]",
+          "html": "<a href=\"https://aem-qa.hollandamerica.com/en/global-search\" class=\"cmp-global-header__menu-link search-icon\" data-automation-id=\"careers-Search\" target=\"_self\">Search</a>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": ".cmp-global-header__navigation-items-top-row:nth-child(2) > .cmp-list__item.cmp-favorites-component.hal-brand > .cmp-list__item-link.favourites[aria-label=\"Favorites\"] > .cmp-list__item-title",
+          "html": "<span class=\"cmp-list__item-title\">Favorites</span>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": ".cmp-global-header__top-row > .cmp-global-header__top-link > .cmp-global-header__nav-top-row > .language-dropdown.cmp-global-header__navigation-items-top-row > .language-icon.cmp-global-header__selected-value[data-automation-id=\"careers-Language\"]",
+          "html": "<a href=\"javascript:void(0);\" aria-haspopup=\"true\" aria-expanded=\"false\" role=\"button\" class=\"cmp-global-header__menu-link  language-icon cmp-global-header__selected-value\" data-automation-id=\"careers-Language\" aria-atomic=\"true\" aria-label",
+          "reason": [
+            "Element's background color could not be determined due to a pseudo element"
+          ]
+        },
+        {
+          "target": ".cmp-global-header__top-row > .cmp-global-header__top-link > .cmp-global-header__nav-top-row > .chat-dropdown.cmp-global-header__navigation-items-top-row > .chat-icon[data-automation-id=\"careers-Chat\"][href=\"javascript:void(0);\"]",
+          "html": "<a href=\"javascript:void(0);\" aria-haspopup=\"true\" aria-expanded=\"false\" role=\"button\" class=\"cmp-global-header__menu-link chat-icon\" data-automation-id=\"careers-Chat\">Chat</a>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": ".login-section > .cmp-login-modal-component[data-component=\"login-modal-component\"][data-login-url=\"/api/sso/v1/login\"] > .login-modal-component-container > .login-icon.cmp-global-header__menu-link[aria-label=\"Login opens a dialog\"]",
+          "html": "<div id=\"loginModalComponentButton\" aria-label=\"Login opens a dialog\" role=\"button\" class=\"cmp-global-header__menu-link login-icon\" tabindex=\"0\">Log In</div>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "a[data-id=\"Bookacruise\"]",
+          "html": "<a href=\"#\" class=\"cmp-global-header__navlink\" role=\"button\" aria-haspopup=\"true\" data-id=\"Bookacruise\" aria-expanded=\"false\" data-automation-id=\"careers-Bookacruise\">Book Cruises</a>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "a[data-id=\"destinations\"]",
+          "html": "<a href=\"#\" class=\"cmp-global-header__navlink\" role=\"button\" aria-haspopup=\"true\" data-id=\"destinations\" aria-expanded=\"false\" data-automation-id=\"careers-destinations\">Destinations</a>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "a[data-id=\"alaska\"]",
+          "html": "<a href=\"#\" class=\"cmp-global-header__navlink\" role=\"button\" aria-haspopup=\"true\" data-id=\"alaska\" aria-expanded=\"false\" data-automation-id=\"careers-alaska\">Alaska</a>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "a[data-id=\"shiplife\"]",
+          "html": "<a href=\"#\" class=\"cmp-global-header__navlink\" role=\"button\" aria-haspopup=\"true\" data-id=\"shiplife\" aria-expanded=\"false\" data-automation-id=\"careers-shiplife\">Ship Life</a>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "a[data-id=\"deals\"]",
+          "html": "<a href=\"#\" class=\"cmp-global-header__navlink\" role=\"button\" aria-haspopup=\"true\" data-id=\"deals\" aria-expanded=\"false\" data-automation-id=\"careers-deals\">Deals</a>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "a[data-id=\"managemycruise\"]",
+          "html": "<a href=\"#\" class=\"cmp-global-header__navlink\" role=\"button\" aria-haspopup=\"true\" data-id=\"managemycruise\" aria-expanded=\"false\" data-automation-id=\"careers-managemycruise\">Manage My Cruise</a>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": ".cmp-global-header__nav-cta-text",
+          "html": "<span class=\"cmp-global-header__nav-cta-text\">Holland America Evolutions</span>",
+          "reason": [
+            "Element's background color could not be determined because it's partially obscured by another element"
+          ]
+        },
+        {
+          "target": "h1",
+          "html": "<h1 class=\"heading\">Careers</h1>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": ".subheading > p",
+          "html": "<p>Begin your journey with Holland America Line, where experiences are too good to hurry through.</p>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": ".cmp-home-footer__title__heading",
+          "html": "<h2 class=\"cmp-home-footer__title__heading\">Savour the Journey</h2>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "video-caption",
+      "impact": "critical",
+      "help": "<video> elements must have captions",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/video-caption?application=playwright",
+      "nodeCount": 1,
+      "nodes": [
+        {
+          "target": "video",
+          "html": "<video playsinline=\"\" class=\"video-player video-style\" preload=\"metadata\" poster=\"/content/dam/hal/marketing-assets/career-hub/c124-career-hero.png\" title=\"Careers\" muted=\"true\" loop=\"true\" autoplay=\"true\">",
+          "reason": [
+            "Check that captions are available for the element"
+          ]
+        }
+      ]
+    }
+  ],
+  "artifacts": {
+    "html": "webkit/html/content_hal_global_en_about_our_company_careers-Careers-webkit-2026-12-01T18-15-06-417Z.html",
+    "json": "webkit/json/content_hal_global_en_about_our_company_careers-Careers-webkit-2026-12-01T18-15-06-417Z.json",
+    "fullPage": "webkit/screenshots/content_hal_global_en_about_our_company_careers-Careers-webkit-2026-12-01T18-15-06-417Z.png",
+    "annotated": "webkit/screenshots/content_hal_global_en_about_our_company_careers-Careers-webkit-2026-12-01T18-15-06-417Z-annotated.png"
+  }
+}

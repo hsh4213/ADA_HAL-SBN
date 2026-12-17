@@ -1,0 +1,187 @@
+{
+  "project": "Mobile Safari",
+  "projectLabel": "Mobile_Safari",
+  "linkType": "internal",
+  "status": "failed",
+  "page": "/content/hal/global/en/about/our-company/sustainability",
+  "url": "https://aem-qa.hollandamerica.com/content/hal/global/en/about/our-company/sustainability",
+  "timestamp": "2026-12-01T18:18:14.727Z",
+  "counts": {
+    "total": 1,
+    "critical": 0,
+    "serious": 1,
+    "moderate": 0,
+    "minor": 0
+  },
+  "violations": [
+    {
+      "id": "aria-command-name",
+      "impact": "serious",
+      "help": "ARIA commands must have an accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-command-name?application=playwright",
+      "nodeCount": 5,
+      "targets": [
+        ".videoteaser.aem-GridColumn--default--12.aem-GridColumn:nth-child(1) > .cmp-left_video-teaser > .cmp-teaser-container[data-component=\"video-teaser-component\"] > .cmp-video-teaser--panel > .embed > .cmp-video-teaser__youtube-container > .cmp-video-teaser__youtube-player > .cmp-video-teaser__youtube-img > .cmp-video-teaser__youtube-play-btn.video-play-icon[data-automation-id=\"sustainability-play_video\"]",
+        ".videoteaser.aem-GridColumn--default--12.aem-GridColumn:nth-child(2) > .cmp-right_video-teaser > .cmp-teaser-container[data-component=\"video-teaser-component\"] > .cmp-video-teaser--panel > .embed > .cmp-video-teaser__youtube-container > .cmp-video-teaser__youtube-player > .cmp-video-teaser__youtube-img > .cmp-video-teaser__youtube-play-btn.video-play-icon[data-automation-id=\"sustainability-play_video\"]",
+        ".videoteaser.aem-GridColumn--default--12.aem-GridColumn:nth-child(3) > .cmp-left_video-teaser > .cmp-teaser-container[data-component=\"video-teaser-component\"] > .cmp-video-teaser--panel > .embed > .cmp-video-teaser__youtube-container > .cmp-video-teaser__youtube-player > .cmp-video-teaser__youtube-img > .cmp-video-teaser__youtube-play-btn.video-play-icon[data-automation-id=\"sustainability-play_video\"]",
+        ".videoteaser.aem-GridColumn--default--12.aem-GridColumn:nth-child(4) > .cmp-right_video-teaser > .cmp-teaser-container[data-component=\"video-teaser-component\"] > .cmp-video-teaser--panel > .embed > .cmp-video-teaser__youtube-container > .cmp-video-teaser__youtube-player > .cmp-video-teaser__youtube-img > .cmp-video-teaser__youtube-play-btn.video-play-icon[data-automation-id=\"sustainability-play_video\"]",
+        ".videoteaser.aem-GridColumn--default--12.aem-GridColumn:nth-child(5) > .cmp-left_video-teaser > .cmp-teaser-container[data-component=\"video-teaser-component\"] > .cmp-video-teaser--panel > .embed > .cmp-video-teaser__youtube-container > .cmp-video-teaser__youtube-player > .cmp-video-teaser__youtube-img > .cmp-video-teaser__youtube-play-btn.video-play-icon[data-automation-id=\"sustainability-play_video\"]"
+      ]
+    }
+  ],
+  "incomplete": 3,
+  "incompleteList": [
+    {
+      "id": "aria-valid-attr-value",
+      "impact": "critical",
+      "help": "ARIA attributes must conform to valid values",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-valid-attr-value?application=playwright",
+      "nodeCount": 1,
+      "nodes": [
+        {
+          "target": "#form-text-email",
+          "html": "<input class=\"input-field cmp-form...\" type=\"text\" autocomplete=\"on\" aria-labelledby=\"emailAddress-label\" aria-describedby=\"emailAddress-label\" aria-required=\"true\" aria-invalid=\"false\" aria-label=\"Email address\" id=\"form-text-email\" name=\"",
+          "reason": [
+            "ARIA attribute element ID does not exist on the page: aria-describedby=\"emailAddress-label\""
+          ]
+        }
+      ]
+    },
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=playwright",
+      "nodeCount": 15,
+      "nodes": [
+        {
+          "target": ".cmp-home-footer__title__heading",
+          "html": "<h2 class=\"cmp-home-footer__title__heading\">Savour the Journey</h2>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": ".cmp-home-footer__sub-heading-text",
+          "html": "<span class=\"cmp-home-footer__sub-heading-text\">Experiences With Us Are Too Good To Hurry Through</span>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "#discover-button > .cmp-home-footer__list-title",
+          "html": "<span class=\"cmp-home-footer__list-title\">Explore Cruises</span>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "#resources-button > .cmp-home-footer__list-title",
+          "html": "<span class=\"cmp-home-footer__list-title\">Cruise Destinations</span>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "#about-us-button > .cmp-home-footer__list-title",
+          "html": "<span class=\"cmp-home-footer__list-title\">Plan &amp; Manage Your Cruise</span>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "#help-button > .cmp-home-footer__list-title",
+          "html": "<span class=\"cmp-home-footer__list-title\">Customer Support</span>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": ".cmp-home-footer__banner-title",
+          "html": "<div class=\"cmp-home-footer__banner-title\">\n                            Navigator Mobile App\n                        </div>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": ".cmp-home-footer__banner-decription > div",
+          "html": "<div style=\"\ttext-align: center;\n\">Plan activities, purchase shore excursions, make reservations and more right from your phone while on board.</div>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "a[data-automation-id=\"sustainability-utility-link-0\"]",
+          "html": "<a data-automation-id=\"sustainability-utility-link-0\" href=\"/content/hal/global/en/site-map\" target=\"_self\" aria-label=\"Site Map\">Site Map</a>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "a[data-automation-id=\"sustainability-utility-link-1\"]",
+          "html": "<a data-automation-id=\"sustainability-utility-link-1\" href=\"/content/hal/global/en/about/our-company/careers\" target=\"_self\" aria-label=\"Careers\">Careers</a>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "a[data-automation-id=\"sustainability-utility-link-2\"]",
+          "html": "<a data-automation-id=\"sustainability-utility-link-2\" href=\"/content/hal/global/en/legal-privacy/passenger-bill-of-rights\" target=\"_self\" aria-label=\"Passenger Bill of Rights\">Passenger Bill of Rights</a>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "a[data-automation-id=\"sustainability-utility-link-3\"]",
+          "html": "<a data-automation-id=\"sustainability-utility-link-3\" href=\"/content/hal/global/en/legal-privacy/cruise-contract\" target=\"_self\" aria-label=\"Cruise Contract\">Cruise Contract</a>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "a[data-automation-id=\"sustainability-utility-link-4\"]",
+          "html": "<a data-automation-id=\"sustainability-utility-link-4\" href=\"/content/hal/global/en/legal-privacy/privacy-policy\" target=\"_self\" aria-label=\"Privacy &amp; Cookies\">Privacy &amp; Cookies</a>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "a[data-automation-id=\"sustainability-utility-link-5\"]",
+          "html": "<a data-automation-id=\"sustainability-utility-link-5\" href=\"/content/hal/global/en/legal-privacy/consumer-health-data-privacy-notice\" target=\"_self\" aria-label=\"Consumer Health Data Privacy Notice\">Consumer Health Data Privacy Notice</a>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "a[aria-label=\"Your Privacy Choices\"]",
+          "html": "<a href=\"#\" onclick=\"if(window.OneTrust){OneTrust.ToggleInfoDisplay();}else if(window.Osano){Osano.cm.showDrawer();} return false;\" aria-label=\"Your Privacy Choices\">\n                                Your Privacy Choices\n                    ",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "duplicate-id-aria",
+      "impact": "critical",
+      "help": "IDs used in ARIA and labels must be unique",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/duplicate-id-aria?application=playwright",
+      "nodeCount": 1,
+      "nodes": [
+        {
+          "target": ".videoteaser.aem-GridColumn--default--12.aem-GridColumn:nth-child(1) > .cmp-left_video-teaser > .cmp-teaser-container[data-component=\"video-teaser-component\"] > .cmp-video-teaser--panel > .cmp-play-icon.cmp-modal.modal-btn > .cmp-modal-container > input[type=\"checkbox\"]",
+          "html": "<input id=\"modal-toggle\" type=\"checkbox\">",
+          "reason": [
+            "Document has multiple elements referenced with ARIA with the same id attribute: modal-toggle"
+          ]
+        }
+      ]
+    }
+  ],
+  "artifacts": {
+    "html": "Mobile_Safari/html/content_hal_global_en_about_our_company_sustainability-Sustainability-Mobile_Safari-2026-12-01T18-18-11-230Z.html",
+    "json": "Mobile_Safari/json/content_hal_global_en_about_our_company_sustainability-Sustainability-Mobile_Safari-2026-12-01T18-18-11-230Z.json",
+    "fullPage": "Mobile_Safari/screenshots/content_hal_global_en_about_our_company_sustainability-Sustainability-Mobile_Safari-2026-12-01T18-18-11-230Z.png",
+    "annotated": "Mobile_Safari/screenshots/content_hal_global_en_about_our_company_sustainability-Sustainability-Mobile_Safari-2026-12-01T18-18-11-230Z-annotated.png"
+  }
+}

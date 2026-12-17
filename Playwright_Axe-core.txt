@@ -1,0 +1,98 @@
+Steps to review the report:
+1. Open "index.html" (Dashboard).
+2. Results by Page & Browser section:
+   - Navigate to the Report column and open the "Axe-core Report."
+   - Refer to the "Annotated Screenshot – Highlighted Accessibility Issues" report.
+3. Violations by Rule section:
+   - Navigate to the Description column.
+   - Click the arrow to expand the description and review the issue details, examples, and recommended fixes.
+4. Needs Review by Rule section:
+   - This section contains incomplete axe-core results that require manual verification.
+   - Review the Description column to identify the elements requiring manual verification. The details include the XPath of the relevant elements.
+ 
+The following are the features:
+• Playwright with Axe-core automation testing across multiple browsers (desktop and mobile).
+• 30–40% of issues will be identified before the UAT phase (shift-left strategy).
+• A dashboard report is generated to assist the dev team.
+• Previous reports are cleared to generate a new with ZIP file so developers can download it, begin working, and attach it to the Jira ticket for reference.
+- Choose Internal Or External links which are present in the application (Internal and external (Facebook, third party link - payment gateway)), Feature to choose page rage like 2 - 4, default value is null to run for all the links
+
+Following are the steps, if user wants to run Internal, External, All the links:
+1. Run npm run extract:links command, it will read env.js baseURL and create/update urls.json and 
+It collects:
+- <a href="..."> links
+- <area href="..."> image-map links
+- Links inside open Shadow DOM components
+- Links inside same-origin iframes
+- Separates internal and external URLs
+
+2. $env:TARGET='external'; npx playwright test     # when done, clear it so later runs go back to internal:     $env:TARGET=$null
+- Run axe-core
+- Run the Playwright accessibility tests
+- Create accessibility reports
+- Create dashboard results
+- Visit external URLs
+
+3.
+# Step 1: Read env.js baseURL and create/update urls.json
+npm run extract:links
+
+# Step 2: Run axe-core against all internal links saved in urls.json
+npx playwright test
+
+To run only external links saved in urls.json:
+npm run test:external
+
+To test only a selected internal URL range:
+$env:PAGE_FROM=1
+$env:PAGE_TO=25
+npx playwright test
+
+# To run all internal and external links together:
+Remove-Item Env:PAGE_FROM -ErrorAction SilentlyContinue
+Remove-Item Env:PAGE_TO -ErrorAction SilentlyContinue
+
+$env:TARGET='all'
+npx playwright test
+
+# Extract a limited set of URLs:
+$env:MAX_PAGES=100
+$env:MAX_DEPTH=2
+npm run extract:links
+
+# Then audit only links 1–20 from urls.json:
+$env:PAGE_FROM=1
+$env:PAGE_TO=20
+npx playwright test
+
+
+
+
+***************************************************************************************
+
+You can change retries:
+
+powershell
+
+# Disable retries
+$env:CRAWL_MAX_RETRIES=0
+npm run extract:links
+powershell
+
+# Allow four retries after the first attempt
+$env:CRAWL_MAX_RETRIES=4
+npm run extract:links
+You can also change the timeout per navigation attempt:
+
+powershell
+
+$env:CRAWL_NAV_TIMEOUT_MS=60000
+npm run extract:links
+Verified:
+
+A simulated HTTP 503 retries and records retryCount: 1 with two attempts.
+A simulated HTTP 404 does not retry and is persisted as a detailed failure.
+
+
+
+"

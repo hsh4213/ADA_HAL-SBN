@@ -1,0 +1,47 @@
+{
+  "devDependencies": {
+    "@axe-core/playwright": "^4.11.3",
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.1",
+    "axe-core": "^4.11.4",
+    "axe-html-reporter": "^2.2.11",
+    "axe-playwright": "^2.2.2",
+    "fs-extra": "^11.3.5",
+    "playwright": "^1.60.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  },
+  "name": "playwright_axe_core_ci_cd",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "dependencies": {
+    "@playwright/cli": "^0.1.13",
+    "axios": "^1.16.1",
+    "dotenv": "^17.4.2",
+    "graceful-fs": "^4.2.11",
+    "jsonfile": "^6.2.1",
+    "mustache": "^4.2.0",
+    "playwright-core": "^1.60.0",
+    "universalify": "^2.0.1"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "extract:links": "node utils/crawler.js",
+    "crawl": "node utils/crawler.js",
+    "test": "npx playwright test",
+    "test:chromium": "npx playwright test --project=chromium",
+    "test:firefox": "npx playwright test --project=firefox",
+    "test:webkit": "npx playwright test --project=webkit",
+    "test:all": "npx playwright test",
+    "test:urls": "npx playwright test",
+    "test:nocrawl": "npx playwright test",
+    "test:external": "set TARGET=external&& npx playwright test",
+    "report": "npx playwright show-report",
+    "dashboard": "node utils/dashboard.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

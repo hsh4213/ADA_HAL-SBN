@@ -1,0 +1,140 @@
+{
+  "project": "Mobile Safari",
+  "projectLabel": "Mobile_Safari",
+  "linkType": "internal",
+  "status": "passed",
+  "page": "/content/hal/global/en/about/our-company/we-win-as-a-team",
+  "url": "https://aem-qa.hollandamerica.com/content/hal/global/en/about/our-company/we-win-as-a-team",
+  "timestamp": "2026-12-01T18:18:16.874Z",
+  "counts": {
+    "total": 0,
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+  },
+  "violations": [],
+  "incomplete": 1,
+  "incompleteList": [
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=playwright",
+      "nodeCount": 16,
+      "nodes": [
+        {
+          "target": "h1",
+          "html": "<h1 class=\"heading\">We Win as a Team</h1>",
+          "reason": [
+            "Element's background color could not be determined because it is overlapped by another element"
+          ]
+        },
+        {
+          "target": "h2",
+          "html": "<h2 class=\"cmp-home-footer__title__heading\">Savour the Journey</h2>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": ".cmp-home-footer__sub-heading-text",
+          "html": "<span class=\"cmp-home-footer__sub-heading-text\">Experiences With Us Are Too Good To Hurry Through</span>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "#discover-button > .cmp-home-footer__list-title",
+          "html": "<span class=\"cmp-home-footer__list-title\">Explore Cruises</span>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "#resources-button > .cmp-home-footer__list-title",
+          "html": "<span class=\"cmp-home-footer__list-title\">Cruise Destinations</span>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "#about-us-button > .cmp-home-footer__list-title",
+          "html": "<span class=\"cmp-home-footer__list-title\">Plan &amp; Manage Your Cruise</span>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "#help-button > .cmp-home-footer__list-title",
+          "html": "<span class=\"cmp-home-footer__list-title\">Customer Support</span>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": ".cmp-home-footer__banner-title",
+          "html": "<div class=\"cmp-home-footer__banner-title\">\n                            Navigator Mobile App\n                        </div>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": ".cmp-home-footer__banner-decription > div",
+          "html": "<div style=\"\ttext-align: center;\n\">Plan activities, purchase shore excursions, make reservations and more right from your phone while on board.</div>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "a[aria-label=\"Site Map\"]",
+          "html": "<a data-automation-id=\"we-win-as-a-team-utility-link-0\" href=\"/content/hal/global/en/site-map\" target=\"_self\" aria-label=\"Site Map\">Site Map</a>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "a[aria-label=\"Careers\"]",
+          "html": "<a data-automation-id=\"we-win-as-a-team-utility-link-1\" href=\"/content/hal/global/en/about/our-company/careers\" target=\"_self\" aria-label=\"Careers\">Careers</a>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "a[aria-label=\"Passenger Bill of Rights\"]",
+          "html": "<a data-automation-id=\"we-win-as-a-team-utility-link-2\" href=\"/content/hal/global/en/legal-privacy/passenger-bill-of-rights\" target=\"_self\" aria-label=\"Passenger Bill of Rights\">Passenger Bill of Rights</a>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "a[aria-label=\"Cruise Contract\"]",
+          "html": "<a data-automation-id=\"we-win-as-a-team-utility-link-3\" href=\"/content/hal/global/en/legal-privacy/cruise-contract\" target=\"_self\" aria-label=\"Cruise Contract\">Cruise Contract</a>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": "a[aria-label=\"Privacy & Cookies\"]",
+          "html": "<a data-automation-id=\"we-win-as-a-team-utility-link-4\" href=\"/content/hal/global/en/legal-privacy/privacy-policy\" target=\"_self\" aria-label=\"Privacy &amp; Cookies\">Privacy &amp; Cookies</a>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        },
+        {
+          "target": ".cmp-home-footer__item-link:nth-child(6) > a[target=\"_self\"]",
+          "html": "<a data-automation-id=\"we-win-as-a-team-utility-link-5\" href=\"/content/hal/global/en/legal-privacy/consumer-health-data-privacy-notice\" target=\"_self\" aria-label=\"Consumer Health Data Privacy Notice\">Consumer Health Data Privacy Notice</a>",
+          "reason": [
+            "Element's background color could not be determined due to a background gradient"
+          ]
+        }
+      ]
+    }
+  ],
+  "artifacts": {
+    "html": "Mobile_Safari/html/content_hal_global_en_about_our_company_we_win_as_a_team-We_win_as_a_Tea-Mobile_Safari-2026-12-01T18-18-15-198Z.html",
+    "json": "Mobile_Safari/json/content_hal_global_en_about_our_company_we_win_as_a_team-We_win_as_a_Tea-Mobile_Safari-2026-12-01T18-18-15-198Z.json",
+    "fullPage": "Mobile_Safari/screenshots/content_hal_global_en_about_our_company_we_win_as_a_team-We_win_as_a_Tea-Mobile_Safari-2026-12-01T18-18-15-198Z.png",
+    "annotated": null
+  }
+}

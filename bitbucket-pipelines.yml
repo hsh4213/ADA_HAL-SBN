@@ -1,0 +1,65 @@
+image: mcr.microsoft.com/playwright:v1.60.0-jammy
+
+pipelines:
+
+default:
+
+- parallel:
+    - step:
+        name: Chromium Accessibility Test
+
+        caches:
+          - node
+
+        script:
+          - echo "Installing dependencies"
+          - npm ci
+          - npm install
+          - npx playwright install
+          - TEST_ENV=dev npx playwright test --project=chromium
+
+        artifacts:
+          - reports/chromium/**
+          - playwright-report/**
+
+    - step:
+
+        name: Firefox Accessibility Test
+
+        caches:
+          - node
+
+        script:
+          - echo "Installing dependencies"
+          - npm ci
+          - npm install
+          - npx playwright install
+          - TEST_ENV=dev npx playwright test --project=firefox
+
+        artifacts:
+          - reports/firefox/**
+          - playwright-report/**
+
+    - step:
+
+        name: Webkit Accessibility Test
+
+        caches:
+          - node
+
+        script:
+          - echo "Installing dependencies"
+          - npm ci
+          - npm install
+          - npx playwright install
+          - TEST_ENV=dev npx playwright test --project=webkit
+
+        artifacts:
+          - reports/webkit/**
+          - playwright-report/**
+
+definitions:
+
+caches:
+
+node: ~/.npm
